@@ -1,0 +1,30 @@
+Company: TechNova Solutions
+Founded: 2018
+Headquarters: Bangalore, India
+CEO: Arjun Mehta
+Employees: 1,200
+
+TechNova Solutions is a leading AI and cloud computing company specializing in enterprise automation.
+The company was founded by Arjun Mehta and Priya Sharma in 2018 with an initial investment of $2 million.
+
+Products:
+1. NovaCloud - A cloud infrastructure platform for startups. Pricing starts at $49/month.
+2. NovaAI - An AI-powered analytics dashboard. Pricing starts at $99/month.
+3. NovaSecure - A cybersecurity suite for enterprises. Pricing starts at $199/month.
+
+Revenue:
+- 2022: $15 million
+- 2023: $28 million
+- 2024: $45 million
+
+Office Locations:
+- Bangalore (HQ)
+- Mumbai
+- San Francisco
+- London
+
+Tech Stack: Python, Kubernetes, TensorFlow, PostgreSQL, Redis
+
+The company's mission is to democratize AI for businesses of all sizes.
+TechNova has partnerships with Google Cloud, AWS, and Microsoft Azure.
+The company plans to launch an IPO in 2026.

@@ -1,0 +1,78 @@
+/* Global Styles */
+.stApp {
+    background: linear-gradient(135deg, #1e1e2f 0%, #1a1a24 100%);
+    color: #e0e0e0;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: rgba(30, 30, 47, 0.7);
+    backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* File Uploader styling */
+.stFileUploader > div > div > div > div {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+
+.stFileUploader > div > div > div > div:hover {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(90deg, #4b6cb7 0%, #182848 100%);
+    color: white !important;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    background: linear-gradient(90deg, #5b7cc7 0%, #283858 100%);
+}
+
+/* Chat Messages */
+.stChatMessage {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Alerts */
+.stAlert {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    border-left: 4px solid #4b6cb7;
+}
+
+/* Spinners */
+.stSpinner > div > div {
+    border-top-color: #4b6cb7 !important;
+}
+
+/* Progress bar */
+.stProgress > div > div > div {
+    background-color: #4b6cb7;
+}
+
+/* Divider */
+hr {
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
